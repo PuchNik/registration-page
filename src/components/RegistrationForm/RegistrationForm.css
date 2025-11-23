@@ -1,0 +1,12 @@
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 480px) {
+  .registration-form {
+    gap: 20px;
+  }
+}
+
